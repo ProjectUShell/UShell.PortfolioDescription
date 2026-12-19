@@ -44,12 +44,13 @@
 
   <ItemGroup>
     <PackageReference Include="jose-jwt" Version="5.3.0" />
-    <PackageReference Include="Microsoft.AspNetCore" Version="2.2.0" />
-    <PackageReference Include="Microsoft.AspNetCore.Mvc" Version="2.2.0" />
-    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.2.5" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
   </ItemGroup>
 
+  <ItemGroup>
+    <!-- ASP.NET Core of the target framework (the former Microsoft.AspNetCore.* 2.2 packages had critical vulnerabilities) -->
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\PortfolioDescription.net8.0\PortfolioDescription.net8.0.csproj" />
   </ItemGroup>

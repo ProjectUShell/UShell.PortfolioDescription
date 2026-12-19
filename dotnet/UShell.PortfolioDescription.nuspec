@@ -16,13 +16,13 @@
     <projectUrl>https://github.com/ProjectUShell/UShell.PortfolioDescription.git</projectUrl>
     <dependencies>
       <group targetFramework=".NETFramework4.8">
-        <dependency id="SmartStandards.AuthTokenHandling" version="3.0.4" />
+        <dependency id="SmartStandards.AuthTokenHandling" version="6.0.7" />
       </group>
       <group targetFramework="net8.0">
-        <dependency id="SmartStandards.AuthTokenHandling" version="3.0.4" />
+        <dependency id="SmartStandards.AuthTokenHandling" version="6.0.7" />
       </group>
       <group targetFramework="net10.0">
-        <dependency id="SmartStandards.AuthTokenHandling" version="3.0.4" />
+        <dependency id="SmartStandards.AuthTokenHandling" version="6.0.7" />
       </group>   
     </dependencies>
   </metadata>

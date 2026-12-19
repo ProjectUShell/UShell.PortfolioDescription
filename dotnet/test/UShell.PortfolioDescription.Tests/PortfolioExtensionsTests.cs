@@ -160,7 +160,7 @@ namespace UShell.Tests {
 
     [TestMethod]
     public void LoadAggregatedModuleDescription_HandlesNullPortfolio_Throws() {
-      Assert.ThrowsException<ArgumentNullException>(() => PortfolioExtensions.LoadAggregatedModuleDescription(null));
+      Assert.ThrowsExactly<ArgumentNullException>(() => PortfolioExtensions.LoadAggregatedModuleDescription(null));
     }
 
   }
