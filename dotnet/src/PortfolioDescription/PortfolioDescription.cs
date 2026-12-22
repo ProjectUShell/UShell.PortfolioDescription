@@ -79,6 +79,12 @@ namespace UShell {
     /// </summary>
     public string[] ModuleDescriptionUrls { get; set; } = new string[] { };
 
+    /// <summary>
+    /// Tags of the portfolio for the portfolio index (e.g. { "area": "Sales" }), which a portfolio
+    /// chooser can filter by.
+    /// </summary>
+    public Dictionary<string, string> PortfolioTags { get; set; } = null;
+
     public static PortfolioDescription Build(string applicationTitle, Action<PortfolioDescription> customizingMethod = null) {
       var instance = new PortfolioDescription { ApplicationTitle  = applicationTitle };
       if(customizingMethod != null) customizingMethod.Invoke(instance);

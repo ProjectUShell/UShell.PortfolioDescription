@@ -11,6 +11,8 @@
   <ItemGroup>
     <Compile Include="$(MSBuildThisFileDirectory)IStaticPortfolioRegistrar.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)StaticPortfolioService.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)FilePortfolioRepository.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)FilePortfolioService.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)PortfolioController.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)SetupExtensions.cs" />
   </ItemGroup>

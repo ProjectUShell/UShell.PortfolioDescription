@@ -263,6 +263,12 @@ export class PortfolioDescription {
    * (portfolio.json)-url where the current PortfolioDescription was loaded from.
    */
   public moduleDescriptionUrls: string[] = [];
+
+  /**
+   * Tags of the portfolio for the portfolio index (e.g. { "area": "Sales" }), which a portfolio
+   * chooser can filter by.
+   */
+  public portfolioTags?: { [tagName: string]: string } | null = null;
 }
 
 export class ApplicationScopeEntry {

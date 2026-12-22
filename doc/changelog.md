@@ -8,6 +8,9 @@ This files contains a version history including all changes relevant for semanti
 
 ## Upcoming Changes
 
+ - New Feature: `IPortfolioRepository` (where the portfolio designer reads and writes its files: list, read with version, create, save with version, rename, remove, pictures; the .NET counterpart of `DesignerStore` of the designer) with `DescriptionFile`, `DescriptionFileInfo`, `DescriptionFileKind` and `PortfolioRepositoryException`
+ - New Feature (PortfolioHosting.Mvc): `FilePortfolioRepository` on a folder (same rules as the dev server of the designer: only JSON files, nothing outside the folder, versions against overwriting, removed files go to `.trash`) and `FilePortfolioService` (`IPortfolioService` on the same folder, read on every call: index of all `*.portfolio.json` with `applicationTitle` and `portfolioTags`, modules `{key}/module.json` or `{key}.module.json`)
+ - New Feature: `portfolioTags` of a portfolio (C# `PortfolioTags`, js `portfolioTags`): tags for the portfolio index, which a portfolio chooser can filter by
  - New Feature: issue mode `OAUTH_IMPLICIT_FLOW` of `AuthTokenConfig` (js), as delivered by the UniversalBFF user management
  - Fix: the nuspec dependencies name SmartStandards.AuthTokenHandling 6.0.7 (the assemblies were already built against 6.x, the nuspec still said 3.0.4)
  - PortfolioHosting.Mvc (net8.0) uses the ASP.NET Core framework reference instead of Microsoft.AspNetCore.Mvc.Core 2.2.5
