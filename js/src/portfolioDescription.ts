@@ -8,13 +8,16 @@ export class AuthTokenConfig {
    * LOCAL_BASICAUTH_GENERATION
    * LOCAL_JWT_GENERATION
    * OAUTH_CIBA_CODEGRAND
+   * OAUTH_IMPLICIT_FLOW (the sign-in page returns the token itself, e.g. the OAuth facade of the
+   * UniversalBFF user management)
    */
   public issueMode:
     | 'RAW-INPUT'
     | 'HTTP-GET'
     | 'LOCAL_BASICAUTH_GENERATION'
     | 'LOCAL_JWT_GENERATION'
-    | 'OAUTH_CIBA_CODEGRAND' = 'RAW-INPUT';
+    | 'OAUTH_CIBA_CODEGRAND'
+    | 'OAUTH_IMPLICIT_FLOW' = 'RAW-INPUT';
 
   /**
    * when using issue mode *HTTP-GET*, then it could be: ```"assets/demoAccessToken.txt"```

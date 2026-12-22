@@ -8,6 +8,7 @@ This files contains a version history including all changes relevant for semanti
 
 ## Upcoming Changes
 
+ - New Feature: issue mode `OAUTH_IMPLICIT_FLOW` of `AuthTokenConfig` (js), as delivered by the UniversalBFF user management
  - Fix: the nuspec dependencies name SmartStandards.AuthTokenHandling 6.0.7 (the assemblies were already built against 6.x, the nuspec still said 3.0.4)
  - PortfolioHosting.Mvc (net8.0) uses the ASP.NET Core framework reference instead of Microsoft.AspNetCore.Mvc.Core 2.2.5
  - Tests on MSTest 4; js: TypeScript 5.9, tslint removed
